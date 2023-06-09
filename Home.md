@@ -1,5 +1,9 @@
 Welcome to the drumrox wiki!
 
+v.2.0.0
+![image](https://github.com/psemiletov/drumrox/assets/8168336/9aa0c6a3-27cd-451c-9c9f-6149c374bd63)
+
+
 V.1.0.2
 ![image](https://github.com/psemiletov/drumrox/assets/8168336/b7d1545b-69d7-4d5a-a043-8469cd21deef)
 
